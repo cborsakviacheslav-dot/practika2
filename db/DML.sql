@@ -1,4 +1,4 @@
--- DML скрипт для наповнення бази даних "Ательє" (PostgreSQL)
+-- DML скрипт для наповнення бази даних "Ательє" (SQLite)
 
 -- Наповнення таблиці clients (Клієнти)
 INSERT INTO clients (first_name, last_name, phone_number, email) VALUES
